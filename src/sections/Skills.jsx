@@ -22,7 +22,7 @@ export default function Skills() {
     <Section
       id="skills"
       title={<>My <Em>toolkit</Em></>}
-      sub="Technologies I use to build modern interfaces."
+      sub="The MERN stack and tools I use to build full-stack web applications."
     >
       <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
         {SKILLS.map((group) => {

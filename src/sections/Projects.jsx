@@ -25,9 +25,7 @@ function Shot({ project }) {
         <div className="flex h-full flex-col items-center justify-center gap-3 text-white">
           <ImageOff size={32} strokeWidth={1.4} />
           <span className="text-lg font-semibold">{project.n}</span>
-          <span className="text-sm text-white/70">
-            Add project screenshot
-          </span>
+          <span className="text-sm text-white/70">Live project</span>
         </div>
       )}
 
@@ -45,7 +43,7 @@ export default function Projects() {
     <Section
       id="projects"
       title={<>Selected <Em>work</Em></>}
-      sub="A selection of projects built with thoughtful design and modern frontend technologies."
+      sub="A collection of full-stack web applications built with modern technologies, clean design, and practical functionality."
     >
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {PROJECTS.map((p) => (

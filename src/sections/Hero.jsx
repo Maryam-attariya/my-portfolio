@@ -3,7 +3,7 @@ import { ArrowUpRight, Download, MapPin } from 'lucide-react'
 import { Btn } from '../components/ui'
 import { CFG, STACK } from '../data/data'
 
-const SERVICES = ['Business websites', 'Landing pages', 'React web apps']
+const SERVICES = ['Full-stack web apps', 'REST APIs', 'Responsive websites']
 
 function Photo() {
   const [err, setErr] = useState(false)
@@ -12,7 +12,7 @@ function Photo() {
   ) : (
     <img
       src="/pic.png"
-      alt={`${CFG.name}, frontend developer`}
+      alt={`${CFG.name}, MERN stack developer`}
       onError={() => setErr(true)}
       className="aspect-[3/4] w-full object-cover object-top"
     />
@@ -31,15 +31,15 @@ export default function Hero() {
 
           <h1 className="text-[clamp(2rem,7.2vw,3.5rem)] font-semibold leading-[1.08] tracking-tight sm:text-6xl lg:text-[4.25rem]">
             <span className="block overflow-hidden py-1">
-              <span className="ln block">I build fast, modern websites</span>
+            <span className="ln block">I build full-stack web applications</span>
             </span>
             <span className="block overflow-hidden py-1">
-              <span className="ln block">that help your business grow.</span>
+            <span className="ln block">using the MERN stack.</span>
             </span>
           </h1>
 
           <p className="h-in mt-6 max-w-xl text-lg leading-relaxed text-mute sm:text-xl">
-            Hi, I'm Maryam, a frontend developer from Karachi. I turn your ideas into clean, responsive websites that look great on all devices.
+            Hi, I'm Maryam, a MERN stack developer from Karachi. I build responsive web experiences with MongoDB, Express.js, React, and Node.js.
           </p>
 
           <ul className="h-in mt-6 flex flex-wrap gap-2" aria-label="What I build">
@@ -63,13 +63,13 @@ export default function Hero() {
               <div className="flex items-center justify-between gap-3 border-t border-line px-5 py-4">
                 <div>
                   <p className="font-semibold">{CFG.name}</p>
-                  <p className="text-sm text-mute">Frontend Developer</p>
+                  <p className="text-sm text-mute">MERN Stack Developer</p>
                 </div>
                 <span className="flex items-center gap-1.5 text-sm text-mute"><MapPin size={15} className="text-accent" />{CFG.place}</span>
               </div>
             </div>
-            <span className="par absolute -right-3 -top-6 rounded-xl border border-line bg-surf px-4 py-2 text-sm font-semibold shadow-xl" data-s="-30">React</span>
-            <span className="par absolute -bottom-6 -left-3 rounded-xl border border-line bg-surf px-4 py-2 text-sm font-semibold shadow-xl" data-s="30">Tailwind</span>
+            <span className="par absolute -right-3 -top-6 rounded-xl border border-line bg-surf px-4 py-2 text-sm font-semibold shadow-xl" data-s="-30">Node.js</span>
+            <span className="par absolute -bottom-6 -left-3 rounded-xl border border-line bg-surf px-4 py-2 text-sm font-semibold shadow-xl" data-s="30">MongoDB</span>
           </div>
         </div>
       </div>

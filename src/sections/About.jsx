@@ -51,16 +51,16 @@ export default function About() {
         <div className="min-w-0">
           <div data-r>
             <p className="text-lg leading-relaxed sm:text-xl">
-              I'm a <span className="grad font-semibold">Frontend Developer</span> specializing in creating modern, responsive, and visually compelling digital experiences through clean code, creative design, and user-focused solutions.
+              I'm a <span className="grad font-semibold">MERN Stack Developer</span> building full-stack web applications, from responsive React interfaces to Node.js and Express APIs backed by MongoDB.
             </p>
             <p className="mt-4 text-lg leading-relaxed text-mute">
-              I specialize in HTML5, CSS3, JavaScript (ES6+), Tailwind CSS, Bootstrap, and React, with a focus on clean code, thoughtful design, accessibility, and seamless user experiences. I’m passionate about continuous learning and building intuitive, high-quality web experiences.
+              My toolkit includes MongoDB, Express.js, React, Node.js, JavaScript, and Tailwind CSS. I care about clear, maintainable code and useful experiences, and keep growing through hands-on projects.
             </p>
           </div>
 
           <div data-stag className="mt-8 grid grid-cols-2 gap-3 sm:gap-4">
-            <Stat to={1} suffix="+" label="Years learning" />
-            <Stat to={25} suffix="+" label="Projects built" />
+            <Stat to={2} suffix="+" label="Years in Web Development" />
+            <Stat to={20} suffix="+" label="Projects built" />
           </div>
         </div>
 
